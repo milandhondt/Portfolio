@@ -1,4 +1,4 @@
-import { GiGraduateCap } from "react-icons/gi";
+import { GiGraduateCap } from 'react-icons/gi';
 
 const Education = ({ titel, school, datum, beschrijving }) => {
   return (
@@ -10,9 +10,7 @@ const Education = ({ titel, school, datum, beschrijving }) => {
       <p className="text-lg mb-2">
         {school} &middot; {datum}
       </p>
-      <p>
-        {beschrijving}
-      </p>
+      {beschrijving && <p>{beschrijving}</p>}
     </div>
   );
 };

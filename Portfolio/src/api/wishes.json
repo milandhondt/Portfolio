@@ -1,13 +1,5 @@
 [
   {
-    "id": 1,
-    "name": "Two Point: Campus",
-    "url": "https://www.goonintendoswitch.nl/nintendo-switch-games/two-point-campus/",
-    "img": "./twoPointCampus.webp",
-    "description": "Game voor de switch die mij leuk lijkt :)",
-    "price": 18.99
-  },
-  {
     "id": 2,
     "name": "Snipperclips (plus)",
     "url": "https://www.goonintendoswitch.nl/nintendo-switch-games/snipperclips-plus/",
@@ -50,21 +42,5 @@
     "name": "Games",
     "img": "./idk.jpg",
     "description": "Heb je een game gespeeld die je fantastisch vond? Vraag gerust of ik m al heb en if not mag je die zeker voor mij kopen! Leuke games heb je nooit genoeg van :p"
-  },
-  {
-    "id": 9,
-    "name": "Unrequited Feelings - Leslie B.",
-    "img": "./unreqfeel.jpg",
-    "description": "Boek die me fantastisch lijkt :)",
-    "price": 13.14,
-    "url": "https://www.amazon.com/Unrequited-Feelings-Leslie-B/dp/B0CFCTTZ7K"
-  },
-  {
-    "id": 10,
-    "name": "Yours Truly, - Isaiah Quinn",
-    "img": "./yourtru.jpg",
-    "description": "Boek die me ook heel fantastisch lijkt :)",
-    "price": 14.01,
-    "url": "https://www.amazon.com/Yours-Truly-Isaiah-Quinn/dp/B0GKG2DZYZ"
   }
 ]

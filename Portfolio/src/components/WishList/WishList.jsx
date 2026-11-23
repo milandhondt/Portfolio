@@ -1,8 +1,8 @@
-import Wish from "./Wish";
+import Wish from './Wish';
 
 const WishList = ({ wishes }) => {
   return (
-    <div className="mx-20 flex flex-col gap-10">
+    <div className="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto flex flex-col gap-6">
       {wishes.map((w) => (
         <Wish
           key={w.id}

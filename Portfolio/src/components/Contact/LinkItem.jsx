@@ -5,13 +5,13 @@ const LinkItem = ({ icon, link, text }) => {
         {icon}
       </div>
       <a href={`${link}`}
-        target="_blank"
-        rel="noopener noreferrer"
+        target={link.startsWith('http') ? '_blank' : undefined}
+        rel={link.startsWith('http') ? 'noopener noreferrer' : undefined}
         className="text-base hover:underline break-all">
         {text}
       </a>
     </div>
-  )
-}
+  );
+};
 
 export default LinkItem;

@@ -1,13 +1,12 @@
-import WishList from "../components/WishList/WishList";
-import wishes from "../api/wishes.json";
-import Title from "../components/General Components/Title";
-import Spacer from "../components/Spacer";
+import WishList from '../components/WishList/WishList';
+import wishes from '../api/wishes.json';
+import Title from '../components/General Components/Title';
+import Spacer from '../components/Spacer';
 
 const WishListPage = () => {
   return (
     <div className="bg-[#333333]">
-      <Title pos={"C"} white={true} text={"Mijn wishlist:"} />
-      <Spacer black={true} />
+      <Title pos={'C'} white={true} text={'Mijn verlanglijstje'} />
       <WishList wishes={wishes} />
       <Spacer black={true} />
     </div>
