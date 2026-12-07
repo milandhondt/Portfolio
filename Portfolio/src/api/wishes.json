@@ -42,5 +42,13 @@
     "name": "Games",
     "img": "./idk.jpg",
     "description": "Heb je een game gespeeld die je fantastisch vond? Vraag gerust of ik m al heb en if not mag je die zeker voor mij kopen! Leuke games heb je nooit genoeg van :p"
+  },
+  {
+    "id": 9,
+    "name": "Harry Potter Brei boek",
+    "img": "./HarryPotterBoek.jpg",
+    "url": "https://www.standaardboekhandel.be/p/magisch-breien-9789024590155",
+    "description": "Een boek met allemaal patronen om te breien van Harry Potter",
+    "price": 24.99
   }
 ]
